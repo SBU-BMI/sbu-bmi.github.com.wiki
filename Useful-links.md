@@ -1,0 +1,2 @@
+* **[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)** so your wikis look better.
+* **[Open Project](http://cursus.bmi.stonybrookmedicine.edu)** resource to manage projects at BMI.
