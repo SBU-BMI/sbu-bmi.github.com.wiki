@@ -7,7 +7,7 @@ Please feel encouraged to edit this home page, [create your own](https://github.
 more at **[News Log](https://github.com/SBU-BMI/sbu-bmi.github.com/wiki/News)**. 
 ## Research Areas
 
-### Image Analysis
+### Image Informatics
 ...
 ### Population Health
 ...
