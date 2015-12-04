@@ -1,1 +1,1 @@
-![](https://sbu-bmi.github.io/BMI126.png)
+![lala](https://sbu-bmi.github.io/BMI126.png)
