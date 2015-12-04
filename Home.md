@@ -4,7 +4,7 @@ Please feel encouraged to edit this home page, [create your own](https://github.
 ## News
 ... latest ...
  
-more at   
+more at **[News](https://github.com/SBU-BMI/sbu-bmi.github.com/wiki/News)** 
 ## Research Areas
 
 ### Image Analysis
