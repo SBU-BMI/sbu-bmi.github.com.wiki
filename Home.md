@@ -1,5 +1,5 @@
 Welcome to the sbu-bmi.github.com wiki!
-Please feel encouraged to edit this home page, create your won wiki pages, and link them here.
+Please feel encouraged to edit this home page, [create your own](https://github.com/SBU-BMI/sbu-bmi.github.com/wiki/_new), and link them here.
 
 ## News
 ... latest ...
