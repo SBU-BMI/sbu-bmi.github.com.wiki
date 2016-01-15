@@ -8,8 +8,8 @@ Did you know that if you go to [sbu-bmi.github.io](https://sbu-bmi.github.io) in
 
 3. You now have this icon, click on it ...
 
-![Icon on Phone](http://sbu-bmi.github.io/BMI126.png)
+![Icon on Phone](https://sbu-bmi.github.io/BMI126.png)
 
 ... and you get a native looking app, that looks like this today (automatically updates as you add content to the [github rep](https://github.com/SBU-BMI).
 
-![SBU-BMI App](http://sbu-bmi.github.io/app.png)
+<img src="https://sbu-bmi.github.io/app.png" width="50%">
