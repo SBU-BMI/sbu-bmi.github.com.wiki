@@ -10,6 +10,6 @@ Did you know that if you go to [sbu-bmi.github.io](https://sbu-bmi.github.io) in
 
 ![Icon on Phone](https://sbu-bmi.github.io/BMI126.png)
 
-... and you get a native looking app, that looks like this today (automatically updates as you add content to the [github rep](https://github.com/SBU-BMI).
+... and you get a native looking app, that looks like this today (automatically updates as you add content to the [github rep](https://github.com/SBU-BMI)).
 
 <img src="https://sbu-bmi.github.io/app.png" width="50%">
