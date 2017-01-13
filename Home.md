@@ -1,5 +1,8 @@
-Welcome to the sbu-bmi.github.com wiki!
+Welcome to Stono Brook University's Biomedical Informatics Dept wiki!
 Please feel encouraged to edit this home page, [create your own](https://github.com/SBU-BMI/sbu-bmi.github.com/wiki/_new), and link them here. Notice Pages drop-down link to the right, and link to versioning above (yes, you can reinstate an old version of any page).
+
+## [We are an App](http://bit.ly/stonybmi)
+Click on link above to find out how to install BMI's departmental App.
 
 ## News
 ... latest ...
