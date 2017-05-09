@@ -30,4 +30,7 @@ Maggie's Box App: https://sbu-bmi.github.io/Treemap_In_BoxApp/
 ### Web Computing
 ...
 
+### Positions
+
+[SBU/BMI_Assistant_Professor_apply](http://naples.cc.sunysb.edu/Admin/CampusJob.nsf/369e5b5c664750f98525797b00567353/e3b4e0838532d134852580f9006dc08b?OpenDocument)
 
