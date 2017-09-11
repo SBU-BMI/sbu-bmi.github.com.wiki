@@ -5,7 +5,7 @@ Please feel encouraged to edit this home page, [create your own](https://github.
 Click on link above to find out how to install BMI's departmental App.
 
 ## News
-[Digital Minds](https://mitpress.mit.edu/books/digital-mind) author is talking at BMI Nov 8 ! 
+[Digital Minds](https://mitpress.mit.edu/books/digital-mind) author, Arlindo Oleveira, is talking at BMI Nov 8 ! For a preview see [MIT Press podcast](https://mitpress.mit.edu/sites/default/files/MITP_Oliveira.mp3).
 
 ## Education
 
