@@ -1,4 +1,4 @@
-[Digital Minds](https://mitpress.mit.edu/books/digital-mind) author, Arlindo Oleveira, is talking at BMI Nov 8 ! 
+[Digital Minds](https://mitpress.mit.edu/books/digital-mind) author, Arlindo Oleveira, is talking at BMI Nov 15 ! 
 
 For a preview see [MIT Press podcast](https://mitpress.mit.edu/sites/default/files/MITP_Oliveira.mp3).
 
