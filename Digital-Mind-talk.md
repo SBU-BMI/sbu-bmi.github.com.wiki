@@ -8,7 +8,7 @@ Location: Institute for Advanced Computational Sciences at Stony Brook Universit
 
 ## Title: Digital Minds: Science fiction or near-future reality?
 
-##Abstract:
+**Abstract**:
 Exponential growth is a pattern built deep into the scheme of life, but
 technological change now promises to outstrip even evolutionary change,
 a process that created life and intelligence on Earth. In particular,
@@ -19,7 +19,7 @@ advances in computing technology will enable us to create digital minds,
 either artificial or natural, and discuss briefly the social, legal, and
 ethical implications of such a possibility.
 
-##Short bio:
+**Short bio**:
 Arlindo Oliveira obtained his BSc and MSc degrees in EECS from IST -
 Técnico Lisboa and his PhD, also in EECS, from the University of
 California, Berkeley. His research interests are centered in the areas
