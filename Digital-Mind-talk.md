@@ -4,7 +4,7 @@ For a preview see [MIT Press podcast](https://mitpress.mit.edu/sites/default/fil
 
 ![Digital Mind](https://mitpress.mit.edu/sites/default/files/imagecache/booklist_node/9780262036030.jpg)
 
-Location: Institute for Advanced Computational Sciences at Stony Brook University, [IACS CR1 (map)](https://www.google.com/maps/place/Institute+for+Advanced+Computational+Science/@40.9117705,-73.1207308,18.84z/data=!4m5!3m4!1s0x89e83f31ada0bfab:0x31b25865615fdb51!8m2!3d40.9117202!4d-73.1208761) 11:00-12:00pm
+Location: [Institute for Advanced Computational Sciences](https://www.iacs.stonybrook.edu) at Stony Brook University, [IACS CR1 (map)](https://www.google.com/maps/place/Institute+for+Advanced+Computational+Science/@40.9117705,-73.1207308,18.84z/data=!4m5!3m4!1s0x89e83f31ada0bfab:0x31b25865615fdb51!8m2!3d40.9117202!4d-73.1208761) 11:00-12:00pm
 
 ## Title: Digital Minds: Science fiction or near-future reality?
 
