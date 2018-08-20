@@ -16,7 +16,9 @@ more at **[News Log](https://github.com/SBU-BMI/sbu-bmi.github.com/wiki/News)**.
 ## Research Areas
 
 ### Image Informatics
-...
+
+### Translational Biomedical Informatics
+
 ### Population Health
 #### Maps for DSRIP
 
