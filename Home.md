@@ -6,12 +6,13 @@ Click on link above to find out how to install BMI's departmental App.
 
 ## News
 
+more at **[News Log](https://github.com/SBU-BMI/sbu-bmi.github.com/wiki/News)**. 
+
 ## Education
 
 [Graduate Docs](https://drive.google.com/drive/folders/0B2a2sfdHzkGgYThBYl9IS2FJR1E)
 
- 
-more at **[News Log](https://github.com/SBU-BMI/sbu-bmi.github.com/wiki/News)**. 
+
 ## Research Areas
 
 ### Image Informatics
